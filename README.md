@@ -4,11 +4,16 @@
 
 Site vitrine statique de **TheMadDoG.tmdg**, prestataire informatique basé à **Toulouse (Haute-Garonne, Occitanie, France)**. Il présente ses domaines d'expertise, ses formations, ses partenaires et ses moyens de contact pour les particuliers, TPE/PME et associations de la Métropole toulousaine et de la région Occitanie.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-blue)
-![Zone](https://img.shields.io/badge/zone-Toulouse%20%C2%B7%20Occitanie-red)
+---
+
+![HTML5](https://img.shields.io/badge/HTML5-blue?logo=html5&logoColor=red)
+![CSS3](https://img.shields.io/badge/CSS3-white?logo=css3&logoColor=red)
+![JavaScript](https://img.shields.io/badge/JavaScript-red?logo=javascript&logoColor=red)
+
+---
+
+![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-white)
+![Zone](https://img.shields.io/badge/zone-Toulouse%20%C2%B7%20Occitanie-white)
 
 ## Sommaire
 
