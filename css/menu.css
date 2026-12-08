@@ -134,3 +134,23 @@
   .submenu a { color: #fff; border-color: rgba(255,255,255,.1); padding-left: 40px; }
   .submenu a:hover { background: rgba(255,255,255,.12); color: #fff; padding-left: 44px; }
 }
+.btn-haut {
+  position: fixed;
+  right: 20px; bottom: 20px;
+  width: 46px; height: 46px;
+  border: 0; border-radius: 50%;
+  background: var(--rouge);
+  color: #fff;
+  font-size: 1.3rem;
+  cursor: pointer;
+  box-shadow: var(--ombre);
+  z-index: 900;
+}
+.btn-haut:hover { background: var(--bleu); }
+.btn-haut[hidden] { display: none; }
+
+.menu a.actif { color: #ff6b78; font-weight: 700; }
+
+@media (max-width: 900px) {
+  .has-sub.ouvert > .submenu { display: block; }
+}
