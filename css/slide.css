@@ -1,0 +1,79 @@
+/* InfoServ 1.8 – diaporama de la galerie (CSS pur, 5 diapositives) */
+#gallery { background: var(--gris, #f3f5f9); }
+
+.slideshow {
+  position: relative;
+  max-width: 900px;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(11, 61, 145, .25);
+  background: #000;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  animation: fondu 25s infinite;
+}
+.slide:nth-child(1) { animation-delay: 0s; }
+.slide:nth-child(2) { animation-delay: 5s; }
+.slide:nth-child(3) { animation-delay: 10s; }
+.slide:nth-child(4) { animation-delay: 15s; }
+.slide:nth-child(5) { animation-delay: 20s; }
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.slide figcaption,
+.slide .legende {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: 18px 24px;
+  color: #fff;
+  font-size: 1.05rem;
+  background: linear-gradient(transparent, rgba(7, 42, 102, .9));
+}
+
+@keyframes fondu {
+  0%   { opacity: 0; }
+  4%   { opacity: 1; }
+  20%  { opacity: 1; }
+  24%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* Pause au survol */
+.slideshow:hover .slide { animation-play-state: paused; }
+
+/* Indicateur de progression */
+.slideshow::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: 0;
+  height: 4px;
+  width: 100%;
+  background: var(--rouge, #d62839);
+  transform-origin: left;
+  animation: progression 5s linear infinite;
+}
+@keyframes progression {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+@media (max-width: 600px) {
+  .slideshow { aspect-ratio: 4 / 3; border-radius: 8px; }
+  .slide figcaption, .slide .legende { font-size: .9rem; padding: 12px 14px; }
+}
+
+/* Accessibilité : sans animation, on affiche seulement la première image */
+@media (prefers-reduced-motion: reduce) {
+  .slide { animation: none; }
+  .slide:first-child { opacity: 1; }
+  .slideshow::after { display: none; }
+}
