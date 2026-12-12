@@ -92,36 +92,11 @@ Site vitrine statique de **TheMadDoG.tmdg**, prestataire informatique basé à *
 - [Font Awesome](https://fontawesome.com/) 5.15.4 et 6.1.1 : icônes (CDN cdnjs).
 
 ## Arborescence
-
-```text
-InfoServ1.8/
-├── index.html
-├── reseau_informatique.html
-├── telecommunication.html
-├── genie_logiciel.html
-├── intelligence_economique.html
-├── technologie_internet.html
-├── securite_des_si.html
-├── certification.html
-├── seminaire.html
-├── conference.html
-├── atelier.html
-├── partenaires_locaux.html
-├── partenaires_internationaux.html
-├── assistance.html
-├── telechargement.html
-├── historique.html
-├── mission.html
-├── mentions_legales.html
-├── politique_confidentialite.html
-├── css/        (style.css, menu.css, slide.css)
-├── js/         (script.js)
-└── images/
-```
+>> *Voir docs/structure.md*
 
 ## Installation
-
-Aucune dépendance locale. Une connexion Internet est nécessaire pour les CDN.
+- Aucune dépendance locale.
+- Une connexion Internet est nécessaire pour les CDN.
 
 ```bash
 git clone [https://github.com/TheMadDoG-tmdg/InfoServ1.8.git](https://github.com/TheMadDoG-tmdg/InfoServ1.8.git)
@@ -130,7 +105,7 @@ python -m http.server 8000
 # puis ouvrir http://localhost:8000
 ```
 
-Remplacez l'URL du dépôt par la vôtre si elle diffère.
+- Remplacez l'URL du dépôt par la vôtre si elle diffère.
 
 ## Conformité France / UE
 
