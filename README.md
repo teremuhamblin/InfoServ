@@ -2,10 +2,17 @@
 
 **Site vitrine professionnel de TheMadDoG.tmdg — services informatiques à Toulouse et en Occitanie**
 
+---
+
 [![HTML5](https://img.shields.io/badge/HTML5-blue?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-blue?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+
+---
+
 [![Licence CC0 1.0](https://img.shields.io/badge/license-CC0_1.0-lightgrey)](LICENSE)
+
+---
 
 InfoServ est un site vitrine statique destiné aux particuliers, TPE/PME et associations souhaitant obtenir un accompagnement en réseau, télécommunications, développement, intelligence économique et sécurité des systèmes d’information.
 
