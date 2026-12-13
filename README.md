@@ -1,148 +1,190 @@
 # InfoServ 1.8
 
-### Services informatiques à Toulouse
+**Site vitrine professionnel de TheMadDoG.tmdg — services informatiques à Toulouse et en Occitanie**
 
-Site vitrine statique de **TheMadDoG.tmdg**, prestataire informatique basé à **Toulouse (Haute-Garonne, Occitanie, France)**. Il présente ses domaines d'expertise, ses formations, ses partenaires et ses moyens de contact pour les particuliers, TPE/PME et associations de la Métropole toulousaine et de la région Occitanie.
+[![HTML5](https://img.shields.io/badge/HTML5-blue?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Licence CC0 1.0](https://img.shields.io/badge/license-CC0_1.0-lightgrey)](LICENSE)
 
----
+InfoServ est un site vitrine statique destiné aux particuliers, TPE/PME et associations souhaitant obtenir un accompagnement en réseau, télécommunications, développement, intelligence économique et sécurité des systèmes d’information.
 
-![HTML5](https://img.shields.io/badge/HTML5-blue?logo=html5&logoColor=red)
-![CSS3](https://img.shields.io/badge/CSS3-white?logo=css3&logoColor=red)
-![JavaScript](https://img.shields.io/badge/JavaScript-red?logo=javascript&logoColor=red)
-
----
-
-![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-white)
-![Zone](https://img.shields.io/badge/zone-Toulouse%20%C2%B7%20Occitanie-white)
+> **État du projet :** version de démonstration prépublication. Plusieurs coordonnées, partenaires et contenus éditoriaux restent à remplacer par des informations professionnelles vérifiées.
 
 ## Sommaire
 
 - [Aperçu](#aperçu)
-- [Fonctionnalités](#fonctionnalités)
-- [Structure de la page](#structure-de-la-page)
-- [Navigation](#navigation)
+- [Contenu du site](#contenu-du-site)
 - [Technologies](#technologies)
-- [Arborescence](#arborescence)
-- [Installation](#installation)
-- [Conformité France / UE](#conformité-france--ue)
-- [Référencement local](#référencement-local)
-- [Améliorations recommandées](#améliorations-recommandées)
-- [Contact](#contact)
+- [Structure du dépôt](#structure-du-dépôt)
+- [Installation locale](#installation-locale)
+- [Déploiement](#déploiement)
+- [Personnalisation](#personnalisation)
+- [Qualité et conformité](#qualité-et-conformité)
+- [Contribution](#contribution)
 - [Licence](#licence)
 
 ## Aperçu
 
-`index.html` est la page d'accueil du site. Elle est organisée en sections ancrées (`#home`, `#destination`, `#services`, `#gallery`, `#partenaire`, `#blogs`, `#book-form`). Le menu comporte des sous-menus déroulants et une version mobile en CSS pur. Les animations au défilement utilisent AOS.
+La page d’accueil `index.html` présente les prestations, les formations, les partenaires, les missions et le profil de TheMadDoG.tmdg. La navigation combine des menus déroulants, une navigation mobile en CSS et des liens vers des pages dédiées.
 
-## Fonctionnalités
+Les principales capacités sont :
 
-- Menu à sous-menus, avec bascule mobile via `<input type="checkbox">`.
-- Animations d'apparition au scroll (AOS, durée 800 ms).
-- 6 domaines de prestation et 4 types de formation.
-- Sections partenaires, missions, actualités et présentation.
-- Pied de page avec réseaux sociaux et coordonnées.
-- Mise en page responsive.
+- six domaines de prestation ;
+- quatre formats de formation ;
+- pages dédiées pour les prestations et les formations ;
+- galerie de réalisations ;
+- pages partenaires, assistance, historique et missions ;
+- mentions légales et politique de confidentialité ;
+- animations au défilement via AOS ;
+- mise en page responsive ;
+- données structurées `LocalBusiness` sur la page d’accueil.
 
-## Structure de la page
+## Contenu du site
 
-| Section | Ancre | Contenu |
-|---|---|---|
-| En-tête | `header` | Logo « TheMadDoG.tmdg – Services informatiques », menu, visuel cybersécurité |
-| Accueil | `#home` | Accroche locale (« Votre informaticien à Toulouse ») et bouton d'appel à l'action |
-| Prestations | `#destination` | 6 cartes de domaines |
-| Formations | `#services` | Certification, Séminaire, Conférence, Atelier |
-| Galerie | `#gallery` | Diaporama de réalisations |
-| Partenaires | `#partenaire` | Partenaires locaux (Toulouse/Occitanie) et européens/internationaux |
-| Présentation | `#blogs` | Historique et actualités |
-| Missions | `#mission` | Formation, cybersécurité, accompagnement des entreprises locales |
-| Profil | `#equipe` | Présentation de TheMadDoG.tmdg |
-| Pied de page | `#book-form` | Réseaux sociaux, support, coordonnées, mentions légales |
+| Domaine | Page |
+| --- | --- |
+| Réseau informatique | `reseau_informatique.html` |
+| Télécommunication | `telecommunication.html` |
+| Génie logiciel | `genie_logiciel.html` |
+| Intelligence économique | `intelligence_economique.html` |
+| Technologie internet | `technologie_internet.html` |
+| Sécurité des systèmes d’information | `securite_des_si.html` |
 
-### Domaines de prestation
+| Formation | Page |
+| --- | --- |
+| Certification | `certification.html` |
+| Séminaire | `seminaire.html` |
+| Conférence | `conference.html` |
+| Atelier | `atelier.html` |
 
-1. Réseau informatique (câblage, Wi-Fi, VPN, supervision)
-2. Télécommunication (téléphonie IP, fibre, 4G/5G)
-3. Génie logiciel (applications web et sur mesure)
-4. Intelligence économique (veille concurrentielle et technologique)
-5. Technologie internet (sites web, hébergement, SEO local)
-6. Sécurité des SI (audit, durcissement, sensibilisation)
+Pages institutionnelles :
 
-### Profil
-
-| Pseudo | Rôle |
-|---|---|
-| TheMadDoG.tmdg | Développeur logiciel, spécialiste réseau et sécurité des systèmes d'information |
-
-## Navigation
-
-| Menu | Entrées |
-|---|---|
-| Accueil | `index.html` |
-| Présentation | Historique, Mission, Profil |
-| Prestation | Réseau, Télécom, Génie logiciel, Intelligence économique, Technologie internet, Sécurité des SI |
-| Formation | Certification, Séminaire, Conférence, Atelier |
-| Partenaire | Locaux (Toulouse/Occitanie), Européens et internationaux |
-| Support | Assistance, Téléchargement |
-| Contact | Ancre `#book-form` |
+- `historique.html`
+- `mission.html`
+- `partenaires_locaux.html`
+- `partenaires_internationaux.html`
+- `assistance.html`
+- `telechargement.html`
+- `mentions_legales.html`
+- `politique_confidentialite.html`
 
 ## Technologies
 
-- **HTML5**, **CSS3** (`style.css`, `menu.css`, `slide.css`) et **JavaScript** (`script.js`, chargé avec `defer`).
-- [AOS 2.3.4](https://michalsnik.github.io/aos/) : animations au scroll.
-- [Font Awesome](https://fontawesome.com/) 5.15.4 et 6.1.1 : icônes (CDN cdnjs).
+- **HTML5** — contenu sémantique et liens internes
+- **CSS3** — mise en page responsive dans `css/`
+- **JavaScript** — interactions légères dans `js/script.js`
+- **AOS 2.3.4** — animations au défilement
+- **Font Awesome 6.1.1** — pictogrammes
 
-## Arborescence
->> *Voir docs/structure.md*
+Le dépôt ne nécessite ni gestionnaire de paquets ni étape de compilation. AOS et Font Awesome sont chargés depuis des CDN ; une connexion Internet est donc nécessaire pour afficher ces ressources.
 
-## Installation
-- Aucune dépendance locale.
-- Une connexion Internet est nécessaire pour les CDN.
+## Structure du dépôt
 
-```bash
-git clone [https://github.com/TheMadDoG-tmdg/InfoServ1.8.git](https://github.com/TheMadDoG-tmdg/InfoServ1.8.git)
-cd InfoServ1.8
-python -m http.server 8000
-# puis ouvrir http://localhost:8000
+```text
+.
+├── index.html                  # Page d'accueil
+├── *.html                      # Pages publiques dédiées
+├── css/
+│   ├── style.css               # Styles principaux
+│   ├── menu.css                # Navigation principale
+│   └── slide.css               # Galerie et diaporama
+├── js/
+│   └── script.js               # JavaScript du site
+├── images/                     # Visuels du site
+├── docs/
+│   └── structure.md            # Structure détaillée
+├── .github/
+│   ├── CONTRIBUTING.md         # Guide de contribution
+│   ├── CODE_OF_CONDUCT.md      # Code de conduite
+│   └── SECURITY.md             # Politique de sécurité
+├── LICENSE                     # Licence CC0-1.0
+└── README.md
 ```
 
-- Remplacez l'URL du dépôt par la vôtre si elle diffère.
+## Installation locale
 
-## Conformité France / UE
+Aucune dépendance n’est à installer.
 
-- **Mentions légales** : l'éditeur doit être identifié (nom ou raison sociale, adresse, SIREN/SIRET si activité professionnelle, hébergeur). Ajouter `mentions_legales.html`.
-- **RGPD** : ajouter une politique de confidentialité, surtout si un formulaire de contact est mis en place.
-- **Cookies et tiers** : les CDN (cdnjs) transmettent l'adresse IP des visiteurs. Héberger localement AOS et Font Awesome limite cet effet.
-- **Statut professionnel** : si vous facturez des prestations, vérifiez votre statut (micro-entreprise, etc.) et vos obligations de facturation.
-- **Accessibilité** : viser le RGAA/WCAG (contrastes, `alt` renseignés, navigation clavier).
+```bash
+git clone https://github.com/teremuhamblin/InfoServ.git
+cd InfoServ
+python3 -m http.server 8000
+```
 
-## Référencement local
+Ouvrir ensuite `http://localhost:8000`.
 
-- Mettre `<html lang="fr">`.
-- Titre conseillé : `TheMadDoG.tmdg – Informaticien à Toulouse | Réseau, Sécurité, Développement`.
-- Ajouter une balise `meta description` mentionnant Toulouse et l'Occitanie.
-- Intégrer des données structurées `LocalBusiness` (JSON-LD) avec l'adresse de Toulouse.
-- Créer une fiche Google Business Profile et citer les quartiers ou communes desservis (Toulouse, Blagnac, Colomiers, Labège, Balma, etc.).
+Le serveur Python est prévu uniquement pour le développement local. Il ne doit pas être utilisé comme serveur de production.
 
-## Améliorations recommandées
+## Déploiement
 
-- Corriger les `id` dupliqués (`services`) et la balise `</div>` en trop dans la galerie.
-- Retirer l'attribut invalide `font-family="cursive"` et utiliser le CSS.
-- Ne charger qu'une seule version de Font Awesome.
-- Corriger l'orthographe (« Securiter », « Inteligence », « diffrent », « assitant », etc.).
-- Remplacer les actualités d'exemple (2021-2022) par des réalisations locales datées.
-- Ajouter `rel="noopener noreferrer"` aux liens externes.
-- Remplacer l'e-mail en clair par un formulaire de contact pour limiter le spam.
-- Mettre le copyright à jour (« © 2026 TheMadDoG.tmdg »).
+Le site peut être publié sur toute solution d’hébergement statique :
 
-## Contact
+- GitHub Pages ;
+- un hébergement web classique ;
+- Netlify, Cloudflare Pages ou Vercel ;
+- un serveur HTTP configuré pour servir les fichiers HTML à la racine.
 
-- Localisation : Toulouse (31), France
-- Téléphone : `+33 X XX XX XX XX` (à renseigner)
-- E-mail : `contact@votre-domaine.fr` (à renseigner)
-- Disponibilité : lundi–vendredi, 9h–18h (à adapter)
-- Réseaux : liens GitHub / LinkedIn / Instagram de TheMadDoG.tmdg (à renseigner)
+Pour GitHub Pages, sélectionner dans **Settings → Pages** :
+
+- **Source :** Deploy from a branch ;
+- **Branch :** `main` ;
+- **Folder :** `/ (root)`.
+
+Ne configurez pas de redirection vers un sous-répertoire tant que `index.html` reste à la racine du dépôt.
+
+## Personnalisation
+
+Avant une mise en production, remplacer les contenus provisoires :
+
+1. Adresse professionnelle, téléphone et e-mail :
+   - `index.html`
+   - toutes les pages affichant le pied de page
+   - `mentions_legales.html`
+   - `politique_confidentialite.html`
+   - `assistance.html`
+2. Liens LinkedIn et Instagram.
+3. Nom, statut, SIREN/SIRET, adresse de l’éditeur, directeur de publication et hébergeur dans `mentions_legales.html`.
+4. Partenaires présents dans `partenaires_locaux.html` et `partenaires_internationaux.html`.
+5. Réalisations de démonstration et dates présentes dans `index.html`.
+6. Horaires d’ouverture indiqués dans le pied de page.
+7. Visuels et logos propriétaires dans `images/`.
+
+Les valeurs placeholders actuellement visibles incluent notamment `contact@votre-domaine.fr`, `+33 X XX XX XX XX` et les mentions « à renseigner » ou « à remplacer ».
+
+## Qualité et conformité
+
+Avant publication, vérifier au minimum :
+
+- tous les liens internes et externes ;
+- les ancres du menu principal ;
+- l’affichage ordinateur, tablette et mobile ;
+- les attributs `alt`, les contrastes et la navigation clavier ;
+- l’absence d’identifiants HTML dupliqués ;
+- les messages de la console du navigateur ;
+- les droits d’utilisation des images et logos ;
+- les informations légales et professionnelles ;
+- les traitements de données, cookies et services tiers ;
+- l’éligibilité locale et les données structurées SEO.
+
+Les mentions légales et la politique de confidentialité sont présentes, mais nécessitent des informations vérifiées avant tout usage professionnel.
+
+Pour les standards de contribution HTML, CSS et JavaScript, consulter [CONTRIBUTING.md](.github/CONTRIBUTING.md).
+
+## Contribution
+
+Les propositions sont les bienvenues : corrections de contenu, responsive, accessibilité, qualité du code, référencement local ou conformité.
+
+Avant toute contribution :
+
+1. consultez les issues ouvertes ;
+2. créez une branche dédiée ;
+3. testez le site sur un serveur local ;
+4. vérifiez les pages concernées sur plusieurs tailles d’écran ;
+5. documentez précisément les changements dans la Pull Request.
+
+Consultez le [guide de contribution](.github/CONTRIBUTING.md) et le [code de conduite](.github/CODE_OF_CONDUCT.md).
 
 ## Licence
 
-© 2026 TheMadDoG.tmdg – Toulouse, France.
-Précisez ici la licence du dépôt (par exemple MIT) si vous souhaitez le rendre open source.
+Le contenu de ce dépôt est distribué sous licence **CC0-1.0**. Consultez [LICENSE](LICENSE) pour le texte complet.
