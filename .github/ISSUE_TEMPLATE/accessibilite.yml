@@ -1,0 +1,13 @@
+name: ♿ Accessibilité
+description: Signaler un obstacle d’accessibilité
+title: "♿ [Accessibilité] "
+labels: [accessibility]
+assignees: [teremuhamblin]
+body:
+  - type: textarea
+    id: obstacle
+    attributes: {label: 🚧 Obstacle rencontré}
+    validations: {required: true}
+  - type: input
+    id: technologie
+    attributes: {label: 🧩 Technologie d’assistance / appareil}
