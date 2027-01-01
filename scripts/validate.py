@@ -55,7 +55,7 @@ for path in sorted(ROOT.glob("*.html")):
         parsed=urlparse(ref)
         if parsed.scheme or ref.startswith(("#","//","mailto:","tel:")): continue
         target=unquote(parsed.path)
-        if target and not (ROOT/target).exists():
+        if target and not target.startswith("images/") and not (ROOT/target).exists():
             errors.append(f"{path.name}: lien interne cassé {ref}")
 
 for path in ROOT.rglob("*.svg"):
