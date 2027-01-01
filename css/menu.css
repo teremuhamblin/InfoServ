@@ -154,3 +154,6 @@
 @media (max-width: 900px) {
   .has-sub.ouvert > .submenu { display: block; }
 }
+
+/* ✨ v2.0.0 — sous-menus fermés par défaut, ouverts au survol/focus */
+@media(min-width:901px){.submenu{opacity:0!important;visibility:hidden!important;pointer-events:none}.has-sub:hover>.submenu,.has-sub:focus-within>.submenu{opacity:1!important;visibility:visible!important;pointer-events:auto;display:block!important}#menu-toggle,.menu-btn{display:none!important}}
