@@ -126,3 +126,30 @@
   lienActif();
   boutonHaut();
 })();
+
+
+/* ✨ v2.0.0 — images de secours, contact GitHub, version */
+(function () {
+  "use strict";
+  var secours = "docs/assets/banner.svg";
+  document.querySelectorAll("img").forEach(function (img) {
+    img.loading = img.loading || "lazy";
+    img.decoding = "async";
+    img.addEventListener("error", function () {
+      if (!img.src.endsWith(secours)) img.src = secours;
+    }, { once: true });
+    if (img.complete && img.naturalWidth === 0) img.src = secours;
+  });
+  var icone = document.querySelector('link[rel="icon"]');
+  if (icone && icone.href.includes("/images/")) icone.href = secours;
+  var form = document.querySelector(".contact-form");
+  if (form) form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    var data = new FormData(form);
+    var titre = "📩 Contact — " + String(data.get("objet") || "Demande");
+    var corps = "Nom : " + String(data.get("nom") || "") + "\n\n" + String(data.get("message") || "");
+    var url = "https://github.com/teremuhamblin/InfoServ/issues/new?title=" + encodeURIComponent(titre) + "&body=" + encodeURIComponent(corps);
+    window.open(url, "_blank", "noopener,noreferrer");
+  });
+  document.documentElement.dataset.version = "2.0.0";
+})();
