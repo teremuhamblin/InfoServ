@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions
+    url: https://github.com/teremuhamblin/InfoServ/discussions
+    about: Questions et idées
+  - name: 🛡️ Sécurité
+    url: https://github.com/teremuhamblin/InfoServ/security
+    about: Signaler une faille en privé
