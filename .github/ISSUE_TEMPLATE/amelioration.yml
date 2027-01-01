@@ -1,0 +1,19 @@
+name: ✨ Amélioration
+description: Proposer une fonctionnalité ou une amélioration
+title: "✨ [Amélioration] "
+labels: [enhancement]
+assignees: [teremuhamblin]
+body:
+  - type: textarea
+    id: besoin
+    attributes: {label: 🎯 Besoin, placeholder: Quel problème résoudre ?}
+    validations: {required: true}
+  - type: textarea
+    id: proposition
+    attributes: {label: 💡 Proposition, placeholder: Décrivez la solution envisagée}
+    validations: {required: true}
+  - type: dropdown
+    id: impact
+    attributes:
+      label: 📈 Impact
+      options: [Faible, Moyen, Élevé]
