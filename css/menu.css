@@ -157,3 +157,12 @@
 
 /* ✨ v2.0.0 — sous-menus fermés par défaut, ouverts au survol/focus */
 @media(min-width:901px){.submenu{opacity:0!important;visibility:hidden!important;pointer-events:none}.has-sub:hover>.submenu,.has-sub:focus-within>.submenu{opacity:1!important;visibility:visible!important;pointer-events:auto;display:block!important}#menu-toggle,.menu-btn{display:none!important}}
+
+/* 🧭 Sélecteurs réels du HTML : .sous-menu, #moi, .mobile */
+nav .menu li{position:relative;list-style:none}
+nav .menu .sous-menu{list-style:none;margin:0;padding:8px 0;position:absolute;top:100%;left:0;min-width:240px;background:#072a66;border-radius:0 0 12px 12px;box-shadow:0 18px 40px rgba(0,0,0,.35);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(6px);transition:.25s;z-index:1000}
+nav .menu li:hover>.sous-menu,nav .menu li:focus-within>.sous-menu{opacity:1;visibility:visible;pointer-events:auto;transform:none}
+nav .menu .sous-menu a{display:block;padding:10px 18px;color:#fff;text-decoration:none;white-space:nowrap}
+nav .menu .sous-menu a:hover,nav .menu .sous-menu a:focus{background:rgba(255,255,255,.12);color:#fff}
+@media(min-width:901px){#moi,.mobile{display:none!important}}
+@media(max-width:900px){nav .menu .sous-menu{position:static;opacity:1;visibility:visible;pointer-events:auto;transform:none;box-shadow:none}}
