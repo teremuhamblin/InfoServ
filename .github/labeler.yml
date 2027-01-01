@@ -1,0 +1,12 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file: ['**/*.md', 'docs/**']
+ci:
+  - changed-files:
+      - any-glob-to-any-file: ['.github/workflows/**', '.github/dependabot.yml']
+dependencies:
+  - changed-files:
+      - any-glob-to-any-file: ['.github/dependabot.yml']
+accessibility:
+  - changed-files:
+      - any-glob-to-any-file: ['css/**', 'js/**', '*.html']

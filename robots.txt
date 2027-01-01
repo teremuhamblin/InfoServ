@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://teremuhamblin.github.io/InfoServ/sitemap.xml

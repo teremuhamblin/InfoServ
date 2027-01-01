@@ -1,0 +1,14 @@
+name: 📘 Documentation
+description: Corriger ou améliorer la documentation
+title: "📘 [Docs] "
+labels: [documentation]
+assignees: [teremuhamblin]
+body:
+  - type: textarea
+    id: page
+    attributes: {label: 📄 Page concernée}
+    validations: {required: true}
+  - type: textarea
+    id: correction
+    attributes: {label: ✍️ Correction proposée}
+    validations: {required: true}

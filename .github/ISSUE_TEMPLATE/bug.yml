@@ -1,0 +1,34 @@
+name: 🐛 Bug
+
+description: Signaler un dysfonctionnement du site ou du dépôt
+title: "🐛 [Bug] "
+labels: [bug]
+assignees: [teremuhamblin]
+body:
+  - type: markdown
+    attributes:
+      value: "Merci ! Décrivez le problème sans donnée personnelle ni secret."
+  - type: textarea
+    id: description
+    attributes:
+      label: 🔎 Description
+      placeholder: Que se passe-t-il ?
+    validations: {required: true}
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 🧪 Étapes de reproduction
+      placeholder: "1. …\n2. …"
+    validations: {required: true}
+  - type: input
+    id: environnement
+    attributes:
+      label: 💻 Environnement
+      placeholder: Navigateur, appareil, page concernée
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: ✅ Vérifications
+      options:
+        - label: J’ai cherché une issue existante
+          required: true
